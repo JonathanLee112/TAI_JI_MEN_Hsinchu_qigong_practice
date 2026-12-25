@@ -464,3 +464,366 @@ aside {
     padding-inline: 0;
   }
 }
+.dates {
+  display: flex;
+  gap: 8px;
+  margin: 19px 0 -5px;
+}
+.dates button {
+  flex: 1;
+  flex-direction: column;
+  gap: 1px;
+  border: 1px solid #d5e0da;
+  padding: 6px 2px;
+  font-size: 15px;
+}
+.dates button[aria-pressed="true"] {
+  border-color: #196c5b;
+  color: #145847;
+  background: #edf6f0;
+  font-weight: bold;
+}
+.dates small {
+  font-size: 13px;
+  color: inherit;
+}
+.gold,
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #83520b;
+  font-weight: 600;
+  justify-content: flex-end;
+}
+.coin {
+  height: 20px;
+  width: 20px;
+}
+.progress {
+  justify-content: flex-start;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 400;
+}
+footer {
+  line-height: 1.85;
+}
+@media (max-width: 600px) {
+  .line {
+    grid-template-columns: 16% 34% 27% 23%;
+  }
+  .coin {
+    width: 17px;
+    height: 17px;
+  }
+}
+.wall {
+  background: white;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 18px #253f3310;
+  padding: 28px;
+  margin: -16px 0 48px;
+}
+.attach {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  font-weight: 500;
+  cursor: pointer;
+}
+.attach input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--green);
+  appearance: auto;
+  margin: 0;
+}
+.thought {
+  margin-top: 15px;
+}
+.thought span,
+.postTop,
+.postInfo > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.thought span {
+  justify-content: space-between;
+}
+textarea,
+.composer input {
+  font: inherit;
+  font-weight: 400;
+  display: block;
+  width: 100%;
+  font-size: 16px;
+  color: inherit;
+  box-sizing: border-box;
+  background: white;
+  padding: 12px 14px;
+  border-radius: 11px;
+  border: 1px solid #d5e0da;
+  margin-top: 7px;
+  resize: vertical;
+}
+textarea:focus,
+.composer input:focus {
+  outline: 2px solid var(--green);
+}
+.openWall,
+.more {
+  background: #eff6f0;
+  color: var(--green);
+  padding: 10px 16px;
+  font-weight: bold;
+  font-size: 15px;
+}
+.more {
+  margin: 18px auto 0;
+}
+.notice {
+  font-size: 14px;
+  color: #587269;
+  margin: 12px 0 20px;
+}
+.composer {
+  background: #f5f8f5;
+  border-radius: 15px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+.composer label:first-child {
+  margin: 0;
+}
+.sendPost {
+  width: auto;
+  min-height: 42px;
+  padding: 9px 19px;
+  margin: 12px 0 0 auto;
+}
+.wallEmpty,
+.feedback {
+  color: var(--green);
+  text-align: center;
+  padding: 20px 0;
+}
+.wallEmpty svg {
+  display: block;
+  margin: 0 auto 12px;
+  width: 36px;
+  height: 36px;
+}
+.post {
+  padding: 22px 0 5px;
+  border-top: 1px solid var(--line);
+}
+.avatar {
+  height: 43px;
+  width: 43px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e4f2ea;
+  color: #226654;
+  font-weight: bold;
+}
+.postInfo {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.postInfo .gold {
+  font-size: 14px;
+}
+.postInfo small {
+  font-size: 13px;
+}
+.heart {
+  margin-left: auto;
+  color: #795352;
+  min-width: 68px;
+  border: 1px solid #ebdedb;
+  border-radius: 24px;
+}
+.heart[aria-pressed="true"],
+.heart:hover {
+  color: #bc444a;
+  background: #fff1ef;
+  border-color: #f5d3cc;
+}
+.post p {
+  margin: 12px 0 15px 53px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+}
+@media (max-width: 600px) {
+  .wall {
+    margin-top: -24px;
+    padding: 18px 16px;
+  }
+  .post p {
+    margin-left: 0;
+  }
+  .openWall {
+    padding: 8px 12px;
+  }
+  .composer {
+    padding: 12px;
+  }
+  .heart {
+    min-width: 56px;
+  }
+}
+/* Primary navigation and activity accents */
+.activities {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+  border: 1px solid #dfe7df;
+  border-radius: 16px;
+  background: white;
+  padding: 6px;
+  margin: 0 0 22px;
+  box-shadow: 0 3px 12px #1a463407;
+}
+.activities button {
+  font-weight: 600;
+  font-size: 17px;
+  min-height: 52px;
+  color: #46675f;
+  border-radius: 11px;
+  gap: 10px;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+.activities button svg {
+  height: 22px;
+  width: 22px;
+}
+.activities button[aria-pressed="true"] {
+  background: var(--ink);
+  color: white;
+  box-shadow: 0 3px 6px #1d43351a;
+}
+.activities button:focus-visible {
+  outline: 3px solid #cf9c38;
+  outline-offset: 2px;
+}
+main .grid {
+  --green: var(--ink);
+}
+.grid .dates [aria-pressed="true"],
+.grid .calc,
+.grid .step button {
+  background: var(--tint);
+  color: var(--ink);
+}
+.grid .step button:hover {
+  background: var(--ink);
+  color: white;
+}
+main:not([data-kind="practice"]) .grid .gold,
+main:not([data-kind="practice"]) .progress {
+  color: var(--ink);
+}
+.grid article .top {
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.grid article .top h2 {
+  letter-spacing: 0;
+}
+.grid .progress {
+  line-height: 1.65;
+}
+.grid .empty {
+  min-height: 180px;
+}
+.grid .head {
+  border-radius: 10px;
+}
+.grid .step input {
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 1080px) and (min-width: 931px) {
+  .grid article .top {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .grid .tabs button {
+    flex: 1;
+  }
+}
+@media (max-width: 730px) {
+  .activities {
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    margin: 0 0 20px;
+  }
+  .activities button {
+    min-height: 46px;
+    font-size: 15px;
+    gap: 7px;
+    padding: 6px 2px;
+  }
+  .activities button svg {
+    height: 19px;
+    width: 19px;
+  }
+  .grid article .top {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .grid .tabs button {
+    flex: 1;
+  }
+}
+@media (max-width: 359px) {
+  .activities button {
+    font-size: 14px;
+    gap: 3px;
+  }
+}
+.activities .quiet {
+  display: inline-grid;
+  place-items: center;
+  border: 1.6px solid currentColor;
+  border-radius: 50%;
+  font-size: 16px;
+  line-height: 1;
+  width: 24px;
+  height: 24px;
+  font-weight: 700;
+}
+main:is([data-kind="five"], [data-kind="visit"]) .coin {
+  width: 26px;
+  height: 26px;
+}
+.attendance {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.attendance b {
+  margin-left: auto;
+}
+main[data-kind="visit"] .tabs button {
+  min-width: 84px;
+}
+@media (max-width: 600px) {
+  .activities .quiet {
+    font-size: 14px;
+    width: 21px;
+    height: 21px;
+  }
+  main:is([data-kind="five"], [data-kind="visit"]) .coin {
+    width: 23px;
+    height: 23px;
+  }
+}
