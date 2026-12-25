@@ -276,6 +276,35 @@ footer,
   text-align: left;
   overflow-wrap: anywhere;
 }
+.rank-name {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  min-width: 0;
+  text-align: left;
+}
+.rank-name b {
+  min-width: 0;
+}
+.line.my-rank {
+  background: var(--tint);
+  box-shadow: inset 4px 0 var(--ink);
+  border-radius: 9px;
+  border-bottom-color: transparent;
+}
+.my-rank b {
+  color: var(--ink);
+}
+.me-label {
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--ink);
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
 .line strong {
   color: var(--green);
 }
@@ -825,5 +854,30 @@ main[data-kind="visit"] .tabs button {
   main:is([data-kind="five"], [data-kind="visit"]) .coin {
     width: 23px;
     height: 23px;
+  }
+}
+.sync {
+  display: inline-flex;
+  vertical-align: middle;
+  color: var(--ink);
+  font-size: 13px;
+  padding: 4px 8px;
+}
+.sync svg {
+  width: 14px;
+  height: 14px;
+}
+.sync:disabled,
+.heart[aria-pressed="true"]:disabled {
+  opacity: 0.86;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sync .spin {
+    animation: syncRotate 1s linear infinite;
+  }
+  @keyframes syncRotate {
+    to {
+      transform: rotate(360deg);
+    }
   }
 }
